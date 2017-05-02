@@ -1,23 +1,5 @@
 Welcome to the final-2017-uranus_coders wiki!
 
-Outline:
+This wiki explains the important functions of our project.
 
-vptools.py
-* Virtual Python
-* simulate
-* solplot
-
-main.py
-* initial_position
-* initial_velocity
-* F_gravity
-* isClose
-* F_planets
-* integrate_orbits
-* colVel
-* objectPos
-
-parameters.py
-* stuff
-
-How to run
+To run this code, open the 'Solar System' Jupyter Notebook and run the code.  The VPython windows will appear inline and begin animating.
