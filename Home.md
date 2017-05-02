@@ -1,6 +1,7 @@
 Welcome to the final-2017-uranus_coders wiki!
 
 Outline:
+
 vptools.py
 * Virtual Python
 * simulate
@@ -15,3 +16,8 @@ main.py
 * integrate_orbits
 * colVel
 * objectPos
+
+parameters.py
+* stuff
+
+How to run
