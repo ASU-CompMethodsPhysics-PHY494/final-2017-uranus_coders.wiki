@@ -1,1 +1,1 @@
-stuff
+parameters.py defines the 10 solar system objects that we are looking at: The Sun, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, and the "Celestial Object" that will be colliding with Jupiter.  For each of these objects, the parameters 'name', 'mass', 'period', 'radius', 'semi-major', and 'eccentricity' are given.  These values are called in main.py.
