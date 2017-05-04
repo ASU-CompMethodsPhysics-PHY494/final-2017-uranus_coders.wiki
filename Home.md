@@ -6,4 +6,5 @@ To run this code, open the 'Solar System' Jupyter Notebook and run the code.  Th
 
 
 Greg Smidt was responsible for the code within vptools.py as well as the wiki.
+
 Vishal Mehta was responsible for the code within parameters.py and main.py.
